@@ -4,12 +4,12 @@ Claude Code + Google Antigravity setup from Anthropic's Opus 5.5 / Opus 5 / gene
 
 Install or update on any machine:
 
-    git clone https://github.com/lukaj99/claude-config ~/.claude-config   # first time
+    git clone https://github.com/lukaj99/agent-config ~/.claude-config   # first time
     cd ~/.claude-config && git pull && ./install.sh                        # thereafter
 
 Cloud sessions (Claude app Code tab, claude.ai/code, `claude --cloud`): set the cloud environment's setup script to
 
-    git clone --depth 1 https://github.com/lukaj99/claude-config /tmp/cc && /tmp/cc/install.sh
+    git clone --depth 1 https://github.com/lukaj99/agent-config /tmp/cc && /tmp/cc/install.sh
 
 ## What it installs
 
